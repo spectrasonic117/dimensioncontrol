@@ -1,4 +1,4 @@
-package com.spectrasonic.DimensionControl.listeners.managers;
+package com.spectrasonic.DimensionControl.managers;
 
 import com.spectrasonic.DimensionControl.config.DimensionsConfig;
 import lombok.Getter;

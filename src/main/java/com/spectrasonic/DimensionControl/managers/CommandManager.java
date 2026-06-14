@@ -1,4 +1,4 @@
-package com.spectrasonic.DimensionControl.listeners.managers;
+package com.spectrasonic.DimensionControl.managers;
 
 import co.aikar.commands.PaperCommandManager;
 import com.spectrasonic.DimensionControl.commands.EndCommand;

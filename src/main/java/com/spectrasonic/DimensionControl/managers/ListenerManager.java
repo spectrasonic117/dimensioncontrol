@@ -1,4 +1,4 @@
-package com.spectrasonic.DimensionControl.listeners.managers;
+package com.spectrasonic.DimensionControl.managers;
 
 import com.spectrasonic.DimensionControl.listeners.PortalListener;
 import lombok.RequiredArgsConstructor;
@@ -10,8 +10,8 @@ public class ListenerManager {
 
     private final JavaPlugin plugin;
 
-    public void register(PortalListener portalListener) {
+    public void register(ConfigManager configManager) {
         PluginManager pluginManager = plugin.getServer().getPluginManager();
-        pluginManager.registerEvents(portalListener, plugin);
+        pluginManager.registerEvents(new PortalListener(configManager.getDimensionsConfig()), plugin);
     }
 }
